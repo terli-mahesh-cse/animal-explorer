@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "african-elephant",
+    "name": "African Elephant",
+    "scientificName": "Loxodonta africana",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Savanna",
+    "diet": "Herbivore",
+    "lifespan": "60-70 years",
+    "size": "3-4 meters tall",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The African Elephant is a fascinating mammal.",
+      "It can be typically found in Savanna.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/african-elephant.jpg",
+    "videoUrl": "/assets/videos/african-elephant.mp4"
+  },
+  {
+    "id": "bengal-tiger",
+    "name": "Bengal Tiger",
+    "scientificName": "Panthera tigris tigris",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Forests",
+    "diet": "Carnivore",
+    "lifespan": "10-15 years",
+    "size": "2.7-3.1 meters long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Bengal Tiger is a fascinating mammal.",
+      "It can be typically found in Forests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/bengal-tiger.jpg",
+    "videoUrl": "/assets/videos/bengal-tiger.mp4"
+  },
+  {
+    "id": "cheetah",
+    "name": "Cheetah",
+    "scientificName": "Acinonyx jubatus",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Savanna",
+    "diet": "Carnivore",
+    "lifespan": "10-12 years",
+    "size": "1.1-1.5 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Cheetah is a fascinating mammal.",
+      "It can be typically found in Savanna.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/cheetah.jpg",
+    "videoUrl": "/assets/videos/cheetah.mp4"
+  },
+  {
+    "id": "giraffe",
+    "name": "Giraffe",
+    "scientificName": "Giraffa camelopardalis",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Savanna",
+    "diet": "Herbivore",
+    "lifespan": "25 years",
+    "size": "4.3-5.7 meters tall",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Giraffe is a fascinating mammal.",
+      "It can be typically found in Savanna.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/giraffe.jpg",
+    "videoUrl": "/assets/videos/giraffe.mp4"
+  },
+  {
+    "id": "giant-panda",
+    "name": "Giant Panda",
+    "scientificName": "Ailuropoda melanoleuca",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Bamboo Forests",
+    "diet": "Herbivore",
+    "lifespan": "20 years",
+    "size": "1.2-1.9 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Giant Panda is a fascinating mammal.",
+      "It can be typically found in Bamboo Forests.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/giant-panda.jpg",
+    "videoUrl": "/assets/videos/giant-panda.mp4"
+  },
+  {
+    "id": "red-kangaroo",
+    "name": "Red Kangaroo",
+    "scientificName": "Osphranter rufus",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Deserts",
+    "diet": "Herbivore",
+    "lifespan": "23 years",
+    "size": "1.4-1.8 meters tall",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Red Kangaroo is a fascinating mammal.",
+      "It can be typically found in Deserts.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/red-kangaroo.jpg",
+    "videoUrl": "/assets/videos/red-kangaroo.mp4"
+  },
+  {
+    "id": "grizzly-bear",
+    "name": "Grizzly Bear",
+    "scientificName": "Ursus arctos horribilis",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Forests",
+    "diet": "Omnivore",
+    "lifespan": "25 years",
+    "size": "2 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Grizzly Bear is a fascinating mammal.",
+      "It can be typically found in Forests.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/grizzly-bear.jpg",
+    "videoUrl": "/assets/videos/grizzly-bear.mp4"
+  },
+  {
+    "id": "komodo-dragon",
+    "name": "Komodo Dragon",
+    "scientificName": "Varanus komodoensis",
+    "category": "land",
+    "class": "reptile",
+    "habitat": "Islands",
+    "diet": "Carnivore",
+    "lifespan": "30 years",
+    "size": "3 meters long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Komodo Dragon is a fascinating reptile.",
+      "It can be typically found in Islands.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/komodo-dragon.jpg",
+    "videoUrl": "/assets/videos/komodo-dragon.mp4"
+  },
+  {
+    "id": "reticulated-python",
+    "name": "Reticulated Python",
+    "scientificName": "Malayopython reticulatus",
+    "category": "land",
+    "class": "reptile",
+    "habitat": "Rainforests",
+    "diet": "Carnivore",
+    "lifespan": "20 years",
+    "size": "6 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Reticulated Python is a fascinating reptile.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/reticulated-python.jpg",
+    "videoUrl": "/assets/videos/reticulated-python.mp4"
+  },
+  {
+    "id": "galapagos-tortoise",
+    "name": "Galapagos Tortoise",
+    "scientificName": "Chelonoidis niger",
+    "category": "land",
+    "class": "reptile",
+    "habitat": "Islands",
+    "diet": "Herbivore",
+    "lifespan": "100+ years",
+    "size": "1.5 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Galapagos Tortoise is a fascinating reptile.",
+      "It can be typically found in Islands.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/galapagos-tortoise.jpg",
+    "videoUrl": "/assets/videos/galapagos-tortoise.mp4"
+  },
+  {
+    "id": "ostrich",
+    "name": "Ostrich",
+    "scientificName": "Struthio camelus",
+    "category": "land",
+    "class": "bird",
+    "habitat": "Savanna",
+    "diet": "Omnivore",
+    "lifespan": "40-45 years",
+    "size": "2.1-2.8 meters tall",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Ostrich is a fascinating bird.",
+      "It can be typically found in Savanna.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/ostrich.jpg",
+    "videoUrl": "/assets/videos/ostrich.mp4"
+  },
+  {
+    "id": "goliath-beetle",
+    "name": "Goliath Beetle",
+    "scientificName": "Goliathus",
+    "category": "land",
+    "class": "insect",
+    "habitat": "Tropical Forests",
+    "diet": "Omnivore",
+    "lifespan": "3-6 months",
+    "size": "5-11 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Goliath Beetle is a fascinating insect.",
+      "It can be typically found in Tropical Forests.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/goliath-beetle.jpg",
+    "videoUrl": "/assets/videos/goliath-beetle.mp4"
+  },
+  {
+    "id": "leafcutter-ant",
+    "name": "Leafcutter Ant",
+    "scientificName": "Atta",
+    "category": "land",
+    "class": "insect",
+    "habitat": "Rainforests",
+    "diet": "Fungivore",
+    "lifespan": "1-2 years",
+    "size": "2-15 mm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Leafcutter Ant is a fascinating insect.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a fungivore."
+    ],
+    "imageUrl": "/assets/images/leafcutter-ant.jpg",
+    "videoUrl": "/assets/videos/leafcutter-ant.mp4"
+  },
+  {
+    "id": "king-cobra",
+    "name": "King Cobra",
+    "scientificName": "Ophiophagus hannah",
+    "category": "land",
+    "class": "reptile",
+    "habitat": "Forests",
+    "diet": "Carnivore",
+    "lifespan": "20 years",
+    "size": "3-4 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The King Cobra is a fascinating reptile.",
+      "It can be typically found in Forests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/king-cobra.jpg",
+    "videoUrl": "/assets/videos/king-cobra.mp4"
+  },
+  {
+    "id": "snow-leopard",
+    "name": "Snow Leopard",
+    "scientificName": "Panthera uncia",
+    "category": "land",
+    "class": "mammal",
+    "habitat": "Mountains",
+    "diet": "Carnivore",
+    "lifespan": "15-18 years",
+    "size": "1.1-1.3 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Snow Leopard is a fascinating mammal.",
+      "It can be typically found in Mountains.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/snow-leopard.jpg",
+    "videoUrl": "/assets/videos/snow-leopard.mp4"
+  },
+  {
+    "id": "blue-whale",
+    "name": "Blue Whale",
+    "scientificName": "Balaenoptera musculus",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "80-90 years",
+    "size": "24-30 meters long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Blue Whale is a fascinating mammal.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/blue-whale.jpg",
+    "videoUrl": "/assets/videos/blue-whale.mp4"
+  },
+  {
+    "id": "great-white-shark",
+    "name": "Great White Shark",
+    "scientificName": "Carcharodon carcharias",
+    "category": "water",
+    "class": "fish",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "70 years",
+    "size": "4.5-6 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Great White Shark is a fascinating fish.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/great-white-shark.jpg",
+    "videoUrl": "/assets/videos/great-white-shark.mp4"
+  },
+  {
+    "id": "bottlenose-dolphin",
+    "name": "Bottlenose Dolphin",
+    "scientificName": "Tursiops truncatus",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "40-50 years",
+    "size": "2-4 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Bottlenose Dolphin is a fascinating mammal.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/bottlenose-dolphin.jpg",
+    "videoUrl": "/assets/videos/bottlenose-dolphin.mp4"
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "scientificName": "Orcinus orca",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "50-80 years",
+    "size": "6-8 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Orca is a fascinating mammal.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/orca.jpg",
+    "videoUrl": "/assets/videos/orca.mp4"
+  },
+  {
+    "id": "emperor-penguin",
+    "name": "Emperor Penguin",
+    "scientificName": "Aptenodytes forsteri",
+    "category": "water",
+    "class": "bird",
+    "habitat": "Antarctica",
+    "diet": "Carnivore",
+    "lifespan": "20 years",
+    "size": "1.1-1.3 meters tall",
+    "conservationStatus": "Near Threatened",
+    "conservationStatusCode": "NT",
+    "funFacts": [
+      "The Emperor Penguin is a fascinating bird.",
+      "It can be typically found in Antarctica.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/emperor-penguin.jpg",
+    "videoUrl": "/assets/videos/emperor-penguin.mp4"
+  },
+  {
+    "id": "sea-otter",
+    "name": "Sea Otter",
+    "scientificName": "Enhydra lutris",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Coastal Waters",
+    "diet": "Carnivore",
+    "lifespan": "15-20 years",
+    "size": "1-1.5 meters long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Sea Otter is a fascinating mammal.",
+      "It can be typically found in Coastal Waters.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/sea-otter.jpg",
+    "videoUrl": "/assets/videos/sea-otter.mp4"
+  },
+  {
+    "id": "giant-squid",
+    "name": "Giant Squid",
+    "scientificName": "Architeuthis dux",
+    "category": "water",
+    "class": "mollusc",
+    "habitat": "Deep Ocean",
+    "diet": "Carnivore",
+    "lifespan": "5 years",
+    "size": "10-13 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Giant Squid is a fascinating mollusc.",
+      "It can be typically found in Deep Ocean.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/giant-squid.jpg",
+    "videoUrl": "/assets/videos/giant-squid.mp4"
+  },
+  {
+    "id": "clownfish",
+    "name": "Clownfish",
+    "scientificName": "Amphiprioninae",
+    "category": "water",
+    "class": "fish",
+    "habitat": "Coral Reefs",
+    "diet": "Omnivore",
+    "lifespan": "6-10 years",
+    "size": "10 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Clownfish is a fascinating fish.",
+      "It can be typically found in Coral Reefs.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/clownfish.jpg",
+    "videoUrl": "/assets/videos/clownfish.mp4"
+  },
+  {
+    "id": "manta-ray",
+    "name": "Manta Ray",
+    "scientificName": "Manta birostris",
+    "category": "water",
+    "class": "fish",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "50 years",
+    "size": "7 meters wide",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Manta Ray is a fascinating fish.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/manta-ray.jpg",
+    "videoUrl": "/assets/videos/manta-ray.mp4"
+  },
+  {
+    "id": "manatee",
+    "name": "Manatee",
+    "scientificName": "Trichechus",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Coastal Waters",
+    "diet": "Herbivore",
+    "lifespan": "40 years",
+    "size": "3-4 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Manatee is a fascinating mammal.",
+      "It can be typically found in Coastal Waters.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/manatee.jpg",
+    "videoUrl": "/assets/videos/manatee.mp4"
+  },
+  {
+    "id": "green-sea-turtle",
+    "name": "Green Sea Turtle",
+    "scientificName": "Chelonia mydas",
+    "category": "water",
+    "class": "reptile",
+    "habitat": "Oceans",
+    "diet": "Herbivore",
+    "lifespan": "80 years",
+    "size": "1.5 meters long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Green Sea Turtle is a fascinating reptile.",
+      "It can be typically found in Oceans.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/green-sea-turtle.jpg",
+    "videoUrl": "/assets/videos/green-sea-turtle.mp4"
+  },
+  {
+    "id": "walrus",
+    "name": "Walrus",
+    "scientificName": "Odobenus rosmarus",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Arctic Oceans",
+    "diet": "Carnivore",
+    "lifespan": "40 years",
+    "size": "2-3 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Walrus is a fascinating mammal.",
+      "It can be typically found in Arctic Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/walrus.jpg",
+    "videoUrl": "/assets/videos/walrus.mp4"
+  },
+  {
+    "id": "beluga-whale",
+    "name": "Beluga Whale",
+    "scientificName": "Delphinapterus leucas",
+    "category": "water",
+    "class": "mammal",
+    "habitat": "Arctic Oceans",
+    "diet": "Carnivore",
+    "lifespan": "35-50 years",
+    "size": "4-5.5 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Beluga Whale is a fascinating mammal.",
+      "It can be typically found in Arctic Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/beluga-whale.jpg",
+    "videoUrl": "/assets/videos/beluga-whale.mp4"
+  },
+  {
+    "id": "jellyfish",
+    "name": "Jellyfish",
+    "scientificName": "Scyphozoa",
+    "category": "water",
+    "class": "invertebrate",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "1 year",
+    "size": "Various",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Jellyfish is a fascinating invertebrate.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/jellyfish.jpg",
+    "videoUrl": "/assets/videos/jellyfish.mp4"
+  },
+  {
+    "id": "lionfish",
+    "name": "Lionfish",
+    "scientificName": "Pterois",
+    "category": "water",
+    "class": "fish",
+    "habitat": "Coral Reefs",
+    "diet": "Carnivore",
+    "lifespan": "10-15 years",
+    "size": "30-40 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Lionfish is a fascinating fish.",
+      "It can be typically found in Coral Reefs.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/lionfish.jpg",
+    "videoUrl": "/assets/videos/lionfish.mp4"
+  },
+  {
+    "id": "bald-eagle",
+    "name": "Bald Eagle",
+    "scientificName": "Haliaeetus leucocephalus",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Forests and Coasts",
+    "diet": "Carnivore",
+    "lifespan": "20-30 years",
+    "size": "2 meter wingspan",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Bald Eagle is a fascinating bird.",
+      "It can be typically found in Forests and Coasts.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/bald-eagle.jpg",
+    "videoUrl": "/assets/videos/bald-eagle.mp4"
+  },
+  {
+    "id": "peregrine-falcon",
+    "name": "Peregrine Falcon",
+    "scientificName": "Falco peregrinus",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Mountains and Cities",
+    "diet": "Carnivore",
+    "lifespan": "15 years",
+    "size": "1 meter wingspan",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Peregrine Falcon is a fascinating bird.",
+      "It can be typically found in Mountains and Cities.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/peregrine-falcon.jpg",
+    "videoUrl": "/assets/videos/peregrine-falcon.mp4"
+  },
+  {
+    "id": "harpy-eagle",
+    "name": "Harpy Eagle",
+    "scientificName": "Harpia harpyja",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Rainforests",
+    "diet": "Carnivore",
+    "lifespan": "25-35 years",
+    "size": "2 meter wingspan",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Harpy Eagle is a fascinating bird.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/harpy-eagle.jpg",
+    "videoUrl": "/assets/videos/harpy-eagle.mp4"
+  },
+  {
+    "id": "wandering-albatross",
+    "name": "Wandering Albatross",
+    "scientificName": "Diomedea exulans",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Oceans",
+    "diet": "Carnivore",
+    "lifespan": "50 years",
+    "size": "3.5 meter wingspan",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Wandering Albatross is a fascinating bird.",
+      "It can be typically found in Oceans.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/wandering-albatross.jpg",
+    "videoUrl": "/assets/videos/wandering-albatross.mp4"
+  },
+  {
+    "id": "hummingbird",
+    "name": "Hummingbird",
+    "scientificName": "Trochilidae",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Forests",
+    "diet": "Nectarivore",
+    "lifespan": "3-5 years",
+    "size": "5-13 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Hummingbird is a fascinating bird.",
+      "It can be typically found in Forests.",
+      "It is primarily a nectarivore."
+    ],
+    "imageUrl": "/assets/images/hummingbird.jpg",
+    "videoUrl": "/assets/videos/hummingbird.mp4"
+  },
+  {
+    "id": "macaw",
+    "name": "Macaw",
+    "scientificName": "Ara",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Rainforests",
+    "diet": "Herbivore",
+    "lifespan": "50-60 years",
+    "size": "80-100 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Macaw is a fascinating bird.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/macaw.jpg",
+    "videoUrl": "/assets/videos/macaw.mp4"
+  },
+  {
+    "id": "barn-owl",
+    "name": "Barn Owl",
+    "scientificName": "Tyto alba",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Grasslands",
+    "diet": "Carnivore",
+    "lifespan": "4 years",
+    "size": "90 cm wingspan",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Barn Owl is a fascinating bird.",
+      "It can be typically found in Grasslands.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/barn-owl.jpg",
+    "videoUrl": "/assets/videos/barn-owl.mp4"
+  },
+  {
+    "id": "vampire-bat",
+    "name": "Vampire Bat",
+    "scientificName": "Desmodontinae",
+    "category": "air",
+    "class": "mammal",
+    "habitat": "Caves and Forests",
+    "diet": "Sanguivore",
+    "lifespan": "9 years",
+    "size": "20 cm wingspan",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Vampire Bat is a fascinating mammal.",
+      "It can be typically found in Caves and Forests.",
+      "It is primarily a sanguivore."
+    ],
+    "imageUrl": "/assets/images/vampire-bat.jpg",
+    "videoUrl": "/assets/videos/vampire-bat.mp4"
+  },
+  {
+    "id": "flying-fox",
+    "name": "Flying Fox",
+    "scientificName": "Pteropus",
+    "category": "air",
+    "class": "mammal",
+    "habitat": "Tropical Forests",
+    "diet": "Frugivore",
+    "lifespan": "15 years",
+    "size": "1.5 meter wingspan",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Flying Fox is a fascinating mammal.",
+      "It can be typically found in Tropical Forests.",
+      "It is primarily a frugivore."
+    ],
+    "imageUrl": "/assets/images/flying-fox.jpg",
+    "videoUrl": "/assets/videos/flying-fox.mp4"
+  },
+  {
+    "id": "monarch-butterfly",
+    "name": "Monarch Butterfly",
+    "scientificName": "Danaus plexippus",
+    "category": "air",
+    "class": "insect",
+    "habitat": "Meadows",
+    "diet": "Herbivore",
+    "lifespan": "2-6 weeks",
+    "size": "10 cm wingspan",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Monarch Butterfly is a fascinating insect.",
+      "It can be typically found in Meadows.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/monarch-butterfly.jpg",
+    "videoUrl": "/assets/videos/monarch-butterfly.mp4"
+  },
+  {
+    "id": "dragonfly",
+    "name": "Dragonfly",
+    "scientificName": "Anisoptera",
+    "category": "air",
+    "class": "insect",
+    "habitat": "Wetlands",
+    "diet": "Carnivore",
+    "lifespan": "6 months",
+    "size": "10 cm wingspan",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Dragonfly is a fascinating insect.",
+      "It can be typically found in Wetlands.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/dragonfly.jpg",
+    "videoUrl": "/assets/videos/dragonfly.mp4"
+  },
+  {
+    "id": "toucan",
+    "name": "Toucan",
+    "scientificName": "Ramphastidae",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Rainforests",
+    "diet": "Frugivore",
+    "lifespan": "20 years",
+    "size": "60 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Toucan is a fascinating bird.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a frugivore."
+    ],
+    "imageUrl": "/assets/images/toucan.jpg",
+    "videoUrl": "/assets/videos/toucan.mp4"
+  },
+  {
+    "id": "peacock",
+    "name": "Peacock",
+    "scientificName": "Pavo cristatus",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Forests",
+    "diet": "Omnivore",
+    "lifespan": "15-20 years",
+    "size": "1.5-2.1 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Peacock is a fascinating bird.",
+      "It can be typically found in Forests.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/peacock.jpg",
+    "videoUrl": "/assets/videos/peacock.mp4"
+  },
+  {
+    "id": "flamingo",
+    "name": "Flamingo",
+    "scientificName": "Phoenicopterus",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Lakes",
+    "diet": "Omnivore",
+    "lifespan": "20-30 years",
+    "size": "1-1.5 meters tall",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Flamingo is a fascinating bird.",
+      "It can be typically found in Lakes.",
+      "It is primarily a omnivore."
+    ],
+    "imageUrl": "/assets/images/flamingo.jpg",
+    "videoUrl": "/assets/videos/flamingo.mp4"
+  },
+  {
+    "id": "snowy-owl",
+    "name": "Snowy Owl",
+    "scientificName": "Bubo scandiacus",
+    "category": "air",
+    "class": "bird",
+    "habitat": "Tundra",
+    "diet": "Carnivore",
+    "lifespan": "10 years",
+    "size": "1.5 meter wingspan",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Snowy Owl is a fascinating bird.",
+      "It can be typically found in Tundra.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/snowy-owl.jpg",
+    "videoUrl": "/assets/videos/snowy-owl.mp4"
+  },
+  {
+    "id": "poison-dart-frog",
+    "name": "Poison Dart Frog",
+    "scientificName": "Dendrobatidae",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Rainforests",
+    "diet": "Carnivore",
+    "lifespan": "3-15 years",
+    "size": "1.5-6 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Poison Dart Frog is a fascinating amphibian.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/poison-dart-frog.jpg",
+    "videoUrl": "/assets/videos/poison-dart-frog.mp4"
+  },
+  {
+    "id": "saltwater-crocodile",
+    "name": "Saltwater Crocodile",
+    "scientificName": "Crocodylus porosus",
+    "category": "amphibious",
+    "class": "reptile",
+    "habitat": "Estuaries",
+    "diet": "Carnivore",
+    "lifespan": "70 years",
+    "size": "4-6 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Saltwater Crocodile is a fascinating reptile.",
+      "It can be typically found in Estuaries.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/saltwater-crocodile.jpg",
+    "videoUrl": "/assets/videos/saltwater-crocodile.mp4"
+  },
+  {
+    "id": "hippopotamus",
+    "name": "Hippopotamus",
+    "scientificName": "Hippopotamus amphibius",
+    "category": "amphibious",
+    "class": "mammal",
+    "habitat": "Rivers and Lakes",
+    "diet": "Herbivore",
+    "lifespan": "40-50 years",
+    "size": "3-5 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Hippopotamus is a fascinating mammal.",
+      "It can be typically found in Rivers and Lakes.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/hippopotamus.jpg",
+    "videoUrl": "/assets/videos/hippopotamus.mp4"
+  },
+  {
+    "id": "american-bullfrog",
+    "name": "American Bullfrog",
+    "scientificName": "Lithobates catesbeianus",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Wetlands",
+    "diet": "Carnivore",
+    "lifespan": "7-9 years",
+    "size": "15-20 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The American Bullfrog is a fascinating amphibian.",
+      "It can be typically found in Wetlands.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/american-bullfrog.jpg",
+    "videoUrl": "/assets/videos/american-bullfrog.mp4"
+  },
+  {
+    "id": "axolotl",
+    "name": "Axolotl",
+    "scientificName": "Ambystoma mexicanum",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Lakes",
+    "diet": "Carnivore",
+    "lifespan": "10-15 years",
+    "size": "15-45 cm long",
+    "conservationStatus": "Critically Endangered",
+    "conservationStatusCode": "CR",
+    "funFacts": [
+      "The Axolotl is a fascinating amphibian.",
+      "It can be typically found in Lakes.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/axolotl.jpg",
+    "videoUrl": "/assets/videos/axolotl.mp4"
+  },
+  {
+    "id": "capybara",
+    "name": "Capybara",
+    "scientificName": "Hydrochoerus hydrochaeris",
+    "category": "amphibious",
+    "class": "mammal",
+    "habitat": "Wetlands",
+    "diet": "Herbivore",
+    "lifespan": "8-10 years",
+    "size": "1-1.3 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Capybara is a fascinating mammal.",
+      "It can be typically found in Wetlands.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/capybara.jpg",
+    "videoUrl": "/assets/videos/capybara.mp4"
+  },
+  {
+    "id": "marine-iguana",
+    "name": "Marine Iguana",
+    "scientificName": "Amblyrhynchus cristatus",
+    "category": "amphibious",
+    "class": "reptile",
+    "habitat": "Rocky Coasts",
+    "diet": "Herbivore",
+    "lifespan": "5-12 years",
+    "size": "1.2-1.5 meters long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Marine Iguana is a fascinating reptile.",
+      "It can be typically found in Rocky Coasts.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/marine-iguana.jpg",
+    "videoUrl": "/assets/videos/marine-iguana.mp4"
+  },
+  {
+    "id": "nile-crocodile",
+    "name": "Nile Crocodile",
+    "scientificName": "Crocodylus niloticus",
+    "category": "amphibious",
+    "class": "reptile",
+    "habitat": "Rivers",
+    "diet": "Carnivore",
+    "lifespan": "70-100 years",
+    "size": "4-5 meters long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Nile Crocodile is a fascinating reptile.",
+      "It can be typically found in Rivers.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/nile-crocodile.jpg",
+    "videoUrl": "/assets/videos/nile-crocodile.mp4"
+  },
+  {
+    "id": "platypus",
+    "name": "Platypus",
+    "scientificName": "Ornithorhynchus anatinus",
+    "category": "amphibious",
+    "class": "mammal",
+    "habitat": "Rivers",
+    "diet": "Carnivore",
+    "lifespan": "12 years",
+    "size": "40-50 cm long",
+    "conservationStatus": "Near Threatened",
+    "conservationStatusCode": "NT",
+    "funFacts": [
+      "The Platypus is a fascinating mammal.",
+      "It can be typically found in Rivers.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/platypus.jpg",
+    "videoUrl": "/assets/videos/platypus.mp4"
+  },
+  {
+    "id": "goliath-frog",
+    "name": "Goliath Frog",
+    "scientificName": "Conraua goliath",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Rivers",
+    "diet": "Carnivore",
+    "lifespan": "15 years",
+    "size": "32 cm long",
+    "conservationStatus": "Endangered",
+    "conservationStatusCode": "EN",
+    "funFacts": [
+      "The Goliath Frog is a fascinating amphibian.",
+      "It can be typically found in Rivers.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/goliath-frog.jpg",
+    "videoUrl": "/assets/videos/goliath-frog.mp4"
+  },
+  {
+    "id": "common-toad",
+    "name": "Common Toad",
+    "scientificName": "Bufo bufo",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Forests",
+    "diet": "Carnivore",
+    "lifespan": "10-12 years",
+    "size": "10-15 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Common Toad is a fascinating amphibian.",
+      "It can be typically found in Forests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/common-toad.jpg",
+    "videoUrl": "/assets/videos/common-toad.mp4"
+  },
+  {
+    "id": "hellbender",
+    "name": "Hellbender",
+    "scientificName": "Cryptobranchus alleganiensis",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Rivers",
+    "diet": "Carnivore",
+    "lifespan": "25-30 years",
+    "size": "30-74 cm long",
+    "conservationStatus": "Near Threatened",
+    "conservationStatusCode": "NT",
+    "funFacts": [
+      "The Hellbender is a fascinating amphibian.",
+      "It can be typically found in Rivers.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/hellbender.jpg",
+    "videoUrl": "/assets/videos/hellbender.mp4"
+  },
+  {
+    "id": "beaver",
+    "name": "Beaver",
+    "scientificName": "Castor",
+    "category": "amphibious",
+    "class": "mammal",
+    "habitat": "Rivers and Ponds",
+    "diet": "Herbivore",
+    "lifespan": "10-15 years",
+    "size": "1 meter long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Beaver is a fascinating mammal.",
+      "It can be typically found in Rivers and Ponds.",
+      "It is primarily a herbivore."
+    ],
+    "imageUrl": "/assets/images/beaver.jpg",
+    "videoUrl": "/assets/videos/beaver.mp4"
+  },
+  {
+    "id": "alligator-snapping-turtle",
+    "name": "Alligator Snapping Turtle",
+    "scientificName": "Macrochelys temminckii",
+    "category": "amphibious",
+    "class": "reptile",
+    "habitat": "Rivers and Swamps",
+    "diet": "Carnivore",
+    "lifespan": "50-100 years",
+    "size": "40-80 cm long",
+    "conservationStatus": "Vulnerable",
+    "conservationStatusCode": "VU",
+    "funFacts": [
+      "The Alligator Snapping Turtle is a fascinating reptile.",
+      "It can be typically found in Rivers and Swamps.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/alligator-snapping-turtle.jpg",
+    "videoUrl": "/assets/videos/alligator-snapping-turtle.mp4"
+  },
+  {
+    "id": "red-eyed-tree-frog",
+    "name": "Red-Eyed Tree Frog",
+    "scientificName": "Agalychnis callidryas",
+    "category": "amphibious",
+    "class": "amphibian",
+    "habitat": "Rainforests",
+    "diet": "Carnivore",
+    "lifespan": "5 years",
+    "size": "5-7 cm long",
+    "conservationStatus": "Least Concern",
+    "conservationStatusCode": "LC",
+    "funFacts": [
+      "The Red-Eyed Tree Frog is a fascinating amphibian.",
+      "It can be typically found in Rainforests.",
+      "It is primarily a carnivore."
+    ],
+    "imageUrl": "/assets/images/red-eyed-tree-frog.jpg",
+    "videoUrl": "/assets/videos/red-eyed-tree-frog.mp4"
+  }
+]
